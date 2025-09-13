@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<endpoints xmlns="http://java.sun.com/xml/ns/jax-ws/ri/runtime" version="2.0">
+    
+    <endpoint name="EmployeeService" 
+              implementation="com.fpt.csw.service.EmployeeService"
+              url-pattern="/services/employee"/>
+              
+    <endpoint name="WeatherService" 
+              implementation="com.fpt.csw.service.WeatherService"
+              url-pattern="/services/weather"/>
+              
+</endpoints>
